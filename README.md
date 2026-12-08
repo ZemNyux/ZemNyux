@@ -22,15 +22,83 @@ I build web applications end to end: REST APIs and business logic on **C# / ASP.
 
 ---
 
-## Featured projects
+## ⭐ Candidate projects — the work I stand behind
 
-| Project | What it is | Stack |
+> Every project below is a complete, documented piece of work: each repository has a README with the architecture, the engineering decisions and the real problems hit along the way. Click any name to jump in.
+
+### 🎬 FavoriteFilms — one domain, three layers
+
+The same domain (a Top-10 movies list) implemented three times at increasing levels of complexity. Together they show the full journey: server-rendered pages → REST API → SPA client.
+
+| # | Layer | Repository | What it demonstrates |
+| --- | --- | --- | --- |
+| 1 | Server-rendered | [FavoriteFilmsMVC](https://github.com/ZemNyux/FavoriteFilmsMVC) | ASP.NET Core MVC, Entity Framework Core, SQL Server, code-first migrations |
+| 2 | REST API | [FavoriteFilmsWebAPI](https://github.com/ZemNyux/FavoriteFilmsWebAPI) | ASP.NET Core Web API, full CRUD, Swagger UI documentation |
+| 3 | SPA client | [favorite-films-frontend](https://github.com/ZemNyux/favorite-films-frontend) | React + Vite + axios consuming the API — frontend separated from backend |
+
+### 🩸 City Morgue — the big frontend story
+
+One product evolved through several generations, each repo documented honestly — including the bugs.
+
+| Repository | What it is |
+| --- | --- |
+| [city-morgue-site](https://github.com/ZemNyux/city-morgue-site) | Fan site with 30-second track previews via the iTunes API — **[live demo on GitHub Pages](https://zemnyux.github.io/city-morgue-site/)** |
+| [ReactProject](https://github.com/ZemNyux/ReactProject) | The City Morgue shop — the latest and most complete version, with a full architecture write-up |
+| [QWEN](https://github.com/ZemNyux/QWEN) | An earlier SPA generation, kept with its real bug log — I document failures as carefully as wins |
+
+### ⚡ Real-time services (SignalR)
+
+| Repository | What it is |
+| --- | --- |
+| [SignalRChat](https://github.com/ZemNyux/SignalRChat) | Real-time chat on a SignalR hub — live message push instead of polling |
+| [DrawingChatSignalR](https://github.com/ZemNyux/DrawingChatSignalR) | Collaborative canvas: one user draws, everyone sees the strokes in real time, chat alongside |
+
+### 🛒 Storefronts
+
+| Repository | What it is |
+| --- | --- |
+| [NewBalanceStoreReact](https://github.com/ZemNyux/NewBalanceStoreReact) | React storefront with product catalog and cart state |
+| [Shop](https://github.com/ZemNyux/Shop) | CSS-heavy shop layout — design-first practice |
+| [Store](https://github.com/ZemNyux/Store) | C# store domain: entities, services, business rules |
+| [CheackoutServiceYAKOS](https://github.com/ZemNyux/CheackoutServiceYAKOS) | Checkout service — order flow as a separate service |
+
+### 🧪 Focused backend labs
+
+Small, sharp projects that each isolate one production skill:
+
+| Repository | Skill practiced |
+| --- | --- |
+| [Soccer.Pagination](https://github.com/ZemNyux/Soccer.Pagination) | Server-side pagination over a dataset (C#) |
+| [Asp.Net_Logging](https://github.com/ZemNyux/Asp.Net_Logging) | Structured logging in ASP.NET Core |
+| [StoringPassword](https://github.com/ZemNyux/StoringPassword) | Password hashing & secure storage |
+| [AspNetCoreInjection](https://github.com/ZemNyux/AspNetCoreInjection) | Dependency Injection lifetimes & patterns |
+| [ASP.NET-CORE-Cookies](https://github.com/ZemNyux/ASP.NET-CORE-Cookies) | Cookie auth / state handling |
+| [HTTPS-SMTP-MIME](https://github.com/ZemNyux/HTTPS-SMTP-MIME) | Email sending: SMTP + MIME from C# |
+| [Swagger-UI](https://github.com/ZemNyux/Swagger-UI) | API documentation workflow |
+| [RazerPages1](https://github.com/ZemNyux/RazerPages1) | Razor Pages page-model pattern |
+| [node-about.me.js](https://github.com/ZemNyux/node-about.me.js) | Pure Node.js server without frameworks |
+| [serverNodeJS](https://github.com/ZemNyux/serverNodeJS) | Node.js backend practice |
+| [JS35](https://github.com/ZemNyux/JS35) | Firebase Firestore student list — cloud DB from a static page |
+| [HTML](https://github.com/ZemNyux/HTML) | Multi-page movie catalog site, deployed on GitHub Pages |
+
+---
+
+## 📚 Course repositories — my textbooks
+
+> Every course I take gets its own repository, collected and structured like a textbook: lessons in order, runnable code for every topic, and a README that indexes the whole thing.
+
+| Course | Repository | What's inside |
 | --- | --- | --- |
-| [FavoriteFilmsMVC](https://github.com/ZemNyux/FavoriteFilmsMVC) | Top-10 movies CRUD app with SQL Server and EF Core migrations | ASP.NET Core MVC, EF Core, SQL Server |
-| [FavoriteFilmsWebAPI](https://github.com/ZemNyux/FavoriteFilmsWebAPI) | REST API for the same domain: full CRUD + Swagger UI | ASP.NET Core Web API, Swagger |
-| [favorite-films-frontend](https://github.com/ZemNyux/favorite-films-frontend) | React SPA consuming the API — live on GitHub Pages | React 19, Vite, axios |
-| [SignalRChat2.0](https://github.com/ZemNyux/SignalRChat2.0) | Real-time chat: SignalR hub, login page, message history in SQL Server | ASP.NET Core, SignalR, SQL Server |
-| [city-morgue-site](https://github.com/ZemNyux/city-morgue-site) | Fan site with 30-second track previews via iTunes API — [live demo](https://zemnyux.github.io/city-morgue-site/) | React, Vite |
+| C# — the full track | [CSharp](https://github.com/ZemNyux/CSharp) | The complete C# course — one huge curriculum from basics to advanced topics |
+| OOP | [OOP-C-](https://github.com/ZemNyux/OOP-C-) | Full OOP course: classes, inheritance, polymorphism, interfaces, design practice |
+| C++ | [Cplusplus](https://github.com/ZemNyux/Cplusplus) | The C++ course — syntax, memory, standard library |
+| C++ console practice | [Console-Project](https://github.com/ZemNyux/Console-Project) | Console projects that apply the C++ material hands-on |
+| JavaScript | [JS](https://github.com/ZemNyux/JS) | JavaScript course: language core, DOM, async, practice pages |
+| Databases | [DB](https://github.com/ZemNyux/DB) | Databases: SQL, data modeling, and access from C# — with a project index README |
+| HTML / CSS | [HTML](https://github.com/ZemNyux/HTML) | Web fundamentals course built around a real multi-page site |
+| Python backend | [PythonWEB](https://github.com/ZemNyux/PythonWEB) | Python OOP + web application development (Django track) |
+| Master index | [VSC](https://github.com/ZemNyux/VSC) | The course hub: an indexed map of lessons across topics |
+| Git | [GITbarbados](https://github.com/ZemNyux/GITbarbados) | Git workflow practice: branching, merging, history |
 
 ---
 
