@@ -98,7 +98,6 @@ Small, sharp projects that each isolate one production skill:
 | HTML / CSS | [HTML](https://github.com/ZemNyux/HTML) | Web fundamentals course built around a real multi-page site |
 | Python backend | [PythonWEB](https://github.com/ZemNyux/PythonWEB) | Python OOP + web application development (Django track) |
 | Master index | [VSC](https://github.com/ZemNyux/VSC) | The course hub: an indexed map of lessons across topics |
-| Git | [GITbarbados](https://github.com/ZemNyux/GITbarbados) | Git workflow practice: branching, merging, history |
 
 ---
 
