@@ -129,7 +129,7 @@ Small, sharp projects that each isolate one production skill:
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/snake.svg" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/ZemNyux/output/snake.svg" alt="Contribution snake" />
 </p>
 
 <div align="center">
