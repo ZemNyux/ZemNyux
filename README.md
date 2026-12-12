@@ -197,6 +197,10 @@ Python                   2 repos             █░░░░░░░░░░�
  Last Updated on 12/12/2026 23:19:05 UTC
 <!--END_SECTION:waka-->
 
+## 📈 Full Metrics
+
+![Metrics](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/github-metrics.svg)
+
 <p>
   <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ZemNyux&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=ZemNyux&show_icons=true&locale=en&theme=tokyonight" alt="github stats" />
