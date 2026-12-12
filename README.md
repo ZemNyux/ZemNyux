@@ -128,6 +128,10 @@ Small, sharp projects that each isolate one production skill:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZemNyux&" alt="streak" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/snake.svg" alt="Contribution snake" />
+</p>
+
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&size=14&color=8A8580&center=true&vCenter=true&width=500&height=26&lines=C%D8%9EMORGUE+%C2%A9+ZEMNYUX" alt="footer" />
 </div>
