@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a4b8c&height=200&section=header&text=ZemNyux&fontSize=70&fontColor=58a6ff&fontAlignY=38&desc=backend%20developer%20%7C%20software%20engineer&descSize=22&descAlignY=60" width="100%" />
+</p>
+
 <div align="center">
 
   <img src="https://count.getloli.com/get/@:ZemNyux?theme=moebooru" alt="visitors" />
