@@ -109,7 +109,14 @@ Small, sharp projects that each isolate one production skill:
 
 **Tools:** Git · Docker · Swagger / Postman · Linux
 
-[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,c,cpp,py,django,js,react,mysql,postgres,sqlite,git,github,vscode,webstorm,rider,arduino,docker,autocad,azure,bash,blender,clion,codepen,fastapi,firebase,flask,mysql,netlify,nginx,npm,pycharm,replit,rider,robloxstudio,sqlite,tailwind,unity,vercel,visualstudio,vite,vitest,vscode,webstorm,windows,wordpress,&theme=dark)](https://skillicons.dev)
+### Languages
+[![Languages](https://skillicons.dev/icons?i=cs,c,cpp,py,js&theme=dark)](https://skillicons.dev)
+
+### Frameworks & Libraries
+[![Frameworks & Libraries](https://skillicons.dev/icons?i=dotnet,django,react,tailwind,unity&theme=dark)](https://skillicons.dev)
+
+### Tools & Platforms
+[![Tools & Platforms](https://skillicons.dev/icons?i=git,github,vscode,webstorm,rider,pycharm,clion,docker,mysql,postgres,sqlite,azure,linux,windows,npm,arduino,blender&theme=dark)](https://skillicons.dev)
 
 
 
