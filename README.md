@@ -209,8 +209,6 @@ Python                   2 repos             █░░░░░░░░░░�
 </p>
 
 ## 📈 Full Metrics
-
-![Metrics](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/github-metrics.svg)
 <img src="https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/github-metrics.svg" width="100%" alt="Full Metrics" />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/github-contribution-grid-snake-dark.svg">
