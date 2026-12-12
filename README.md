@@ -116,7 +116,7 @@ Small, sharp projects that each isolate one production skill:
 [![Frameworks & Libraries](https://skillicons.dev/icons?i=dotnet,django,react,tailwind,unity&theme=dark)](https://skillicons.dev)
 
 ### Tools & Platforms
-[![Tools & Platforms](https://skillicons.dev/icons?i=git,github,vscode,webstorm,rider,pycharm,clion,docker,mysql,postgres,sqlite,azure,linux,windows,npm,arduino,blender&theme=dark)](https://skillicons.dev)
+[![Tools & Platforms](https://skillicons.dev/icons?i=git,github,visualstudio,vscode,webstorm,rider,pycharm,clion,docker,mysql,postgres,sqlite,azure,linux,windows,npm,arduino,blender&theme=dark)](https://skillicons.dev)
 
 
 
