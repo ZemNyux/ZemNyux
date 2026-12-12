@@ -197,10 +197,6 @@ Python                   2 repos             █░░░░░░░░░░�
  Last Updated on 12/12/2026 23:19:05 UTC
 <!--END_SECTION:waka-->
 
-## 📈 Full Metrics
-
-![Metrics](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/github-metrics.svg)
-
 <p>
   <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ZemNyux&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=ZemNyux&show_icons=true&locale=en&theme=tokyonight" alt="github stats" />
@@ -211,6 +207,10 @@ Python                   2 repos             █░░░░░░░░░░�
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZemNyux&theme=tokyonight" alt="streak" />
 </p>
+
+## 📈 Full Metrics
+
+![Metrics](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/github-metrics.svg)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/github-contribution-grid-snake-dark.svg">
