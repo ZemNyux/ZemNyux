@@ -198,8 +198,8 @@ Python                   2 repos             █░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 <p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ZemNyux&show_icons=true&locale=en&layout=compact" alt="top languages" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ZemNyux&show_icons=true&locale=en" alt="github stats" />
+  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ZemNyux&show_icons=true&locale=en&layout=compact&theme=radical" alt="top languages" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ZemNyux&show_icons=true&locale=en&theme=radical" alt="github stats" />
 </p>
 
 <br clear="left" />
