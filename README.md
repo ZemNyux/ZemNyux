@@ -194,11 +194,6 @@ Python                   2 repos             █░░░░░░░░░░�
 
 
 
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/assets/bar_graph.png)
-
-
  Last Updated on 12/12/2026 23:19:05 UTC
 <!--END_SECTION:waka-->
 
