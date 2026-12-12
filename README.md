@@ -9,7 +9,7 @@
   <br/>
   <br/>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&size=20&pause=1200&color=FF1A1A&center=true&vCenter=true&width=620&height=34&lines=Backend+%2F+Full-Stack+Developer;C%23+%C2%B7+ASP.NET+Core+%C2%B7+Django+%C2%B7+React" alt="typing" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&size=20&pause=1200&color=1A8CFF&center=true&vCenter=true&width=620&height=34&lines=Backend+%2F+Full-Stack+Developer;C%23+%C2%B7+ASP.NET+Core+%C2%B7+Django+%C2%B7+React" alt="typing" />
 
 </div>
 
