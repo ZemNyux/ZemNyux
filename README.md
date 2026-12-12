@@ -227,3 +227,26 @@ Python                   2 repos             █░░░░░░░░░░�
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&size=14&color=8A8580&center=true&vCenter=true&width=500&height=26&lines=C%D8%9EMORGUE+%C2%A9+ZEMNYUX" alt="footer" />
 </div>
+
+<!--START_SECTION:repo_langs-->
+## 🧬 Languages Across My GitHub Repositories
+
+Top 10 languages across all my GitHub repositories
+
+| # | Language | Share of code | Distribution | Repositories | Detected size |
+|---:|:---|---:|:---|---:|---:|
+| 1 | JavaScript | **32.51%** | `████████░░░░░░░░░░░░░░░░` | 37 | 2.30 MiB |
+| 2 | C# | **19.74%** | `█████░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
+| 3 | CSS | **17.53%** | `████░░░░░░░░░░░░░░░░░░░░` | 38 | 1.24 MiB |
+| 4 | Python | **9.80%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 3 | 709.32 KiB |
+| 5 | HTML | **8.67%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 38 | 627.31 KiB |
+| 6 | C++ | **8.34%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
+| 7 | TypeScript | **3.25%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 235.17 KiB |
+| 8 | Dockerfile | **0.06%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 4.43 KiB |
+| 9 | C | **0.05%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 3.76 KiB |
+| 10 | Sass | **0.03%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 2.44 KiB |
+
+**Languages/formats found:** 12 · **Repositories scanned:** 59 (53 with language data, 1 private, 1 forks) · **Detected code:** 7.07 MiB. **Other 2 languages:** 0.03% of detected code.
+
+**Last successful refresh:** 12 Dec 2026, 23:43:01 UTC · 13 Dec 2026, 01:43:01 EET (Sofia)
+<!--END_SECTION:repo_langs-->
