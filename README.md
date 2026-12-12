@@ -124,6 +124,11 @@ Small, sharp projects that each isolate one production skill:
 
 ## Stats
 
+## 💻 Weekly Coding Activity
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
 <p>
   <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ZemNyux&show_icons=true&locale=en&layout=compact" alt="top languages" />
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=ZemNyux&show_icons=true&locale=en" alt="github stats" />
