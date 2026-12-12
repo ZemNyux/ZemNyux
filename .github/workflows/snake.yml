@@ -1,4 +1,4 @@
-name: generate pacman game
+name: generate snake game
 
 on:
   schedule:
