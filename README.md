@@ -128,9 +128,17 @@ Small, sharp projects that each isolate one production skill:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZemNyux&" alt="streak" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ZemNyux/output/snake.svg" alt="Contribution snake" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/github-contribution-grid-snake.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/pacman-contribution-graph.svg">
+</picture>
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&size=14&color=8A8580&center=true&vCenter=true&width=500&height=26&lines=C%D8%9EMORGUE+%C2%A9+ZEMNYUX" alt="footer" />
