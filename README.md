@@ -128,7 +128,7 @@ Small, sharp projects that each isolate one production skill:
 
 ## Stats
 
-## 💻 Weekly Coding Activity
+### 💻 Weekly Coding Activity
 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-0%20secs-blue?style=flat)
@@ -137,68 +137,68 @@ Small, sharp projects that each isolate one production skill:
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.85%20million%20lines%20of%20code-blue?style=flat)
 
-**🐱 My GitHub Data** 
+**🐱 My GitHub Data**
 
-> 📦 344.2 kB Used in GitHub's Storage 
- > 
+> 📦 344.2 kB Used in GitHub's Storage
+ >
 > 🏆 757 Contributions in the Year 2026
- > 
+ >
 > 🚫 Not Opted to Hire
- > 
-> 📜 57 Public Repositories 
- > 
-> 🔑 1 Private Repositories 
- > 
-**I'm a Night 🦉** 
+ >
+> 📜 57 Public Repositories
+ >
+> 🔑 1 Private Repositories
+ >
+**I'm a Night 🦉**
 
 ```text
-🌞 Morning                65 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
-🌆 Daytime                426 commits         ███████████░░░░░░░░░░░░░░   43.12 % 
-🌃 Evening                364 commits         █████████░░░░░░░░░░░░░░░░   36.84 % 
-🌙 Night                  133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+🌞 Morning                65 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 %
+🌆 Daytime                426 commits         ███████████░░░░░░░░░░░░░░   43.12 %
+🌃 Evening                364 commits         █████████░░░░░░░░░░░░░░░░   36.84 %
+🌙 Night                  133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.46 %
 ```
-📅 **I'm Most Productive on Thursday** 
+📅 **I'm Most Productive on Thursday**
 
 ```text
-Monday                   67 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
-Tuesday                  140 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
-Wednesday                189 commits         █████░░░░░░░░░░░░░░░░░░░░   19.13 % 
-Thursday                 297 commits         ████████░░░░░░░░░░░░░░░░░   30.06 % 
-Friday                   107 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-Saturday                 122 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
-Sunday                   66 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
+Monday                   67 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 %
+Tuesday                  140 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.17 %
+Wednesday                189 commits         █████░░░░░░░░░░░░░░░░░░░░   19.13 %
+Thursday                 297 commits         ████████░░░░░░░░░░░░░░░░░   30.06 %
+Friday                   107 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.83 %
+Saturday                 122 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.35 %
+Sunday                   66 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 %
 ```
 
 
-📊 **This Week I Spent My Time On** 
+📊 **This Week I Spent My Time On**
 
 ```text
-💬 Programming Languages: 
+💬 Programming Languages:
 No Activity Tracked This Week
 
-🔥 Editors: 
+🔥 Editors:
 No Activity Tracked This Week
 ```
 
-🤖 **AI Coding This Week** 
+🤖 **AI Coding This Week**
 
 ```text
 No AI Coding Activity Tracked This Week
 ```
 
-**I Mostly Code in JavaScript** 
+**I Mostly Code in JavaScript**
 
 ```text
-JavaScript               16 repos            ████████░░░░░░░░░░░░░░░░░   31.37 % 
-C#                       15 repos            ███████░░░░░░░░░░░░░░░░░░   29.41 % 
-HTML                     8 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-CSS                      5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
-Python                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+JavaScript               16 repos            ████████░░░░░░░░░░░░░░░░░   31.37 %
+C#                       15 repos            ███████░░░░░░░░░░░░░░░░░░   29.41 %
+HTML                     8 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.69 %
+CSS                      5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 %
+Python                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 %
 ```
 
 
 
- Last Updated on 12/12/2026 23:19:05 UTC
+Last Updated on 12/12/2026 23:19:05 UTC
 <!--END_SECTION:waka-->
 
 <p>
@@ -253,12 +253,11 @@ Top 10 languages across all my GitHub repositories
 **Last successful refresh:** 12 Dec 2026, 23:43:01 UTC · 13 Dec 2026, 01:43:01 EET (Sofia)
 <!--END_SECTION:repo_langs-->
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Quote" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a4b8c&height=150&section=footer&text=thanks%20for%20visiting!&fontSize=36&fontColor=58a6ff&fontAlignY=65" width="100%" />
 </p>
 
-
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Quote" />
+</p>
