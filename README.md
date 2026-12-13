@@ -24,6 +24,12 @@ I build web applications end to end: REST APIs and business logic on **C# / ASP.
 - 💬 **Ask me about:** C#, ASP.NET Core, EF Core, SQL Server, Django, React, custom PC builds
 - 📫 **Reach me:** [Telegram — @ZemNyux](https://t.me/ZemNyux) · nikita.gaber2703@gmail.com
 
+<p align="center">
+  <img src="./undraw_bookworm_pb4e.svg" width="180" alt="Illustration of a person reading a book" />
+  <img src="./undraw_confident-presenter_zya3.svg" width="220" alt="Illustration of a confident presenter" />
+  <img src="./undraw_web-infographic_fq8m.svg" width="220" alt="Illustration of a web infographic" />
+</p>
+
 ---
 
 ## ⭐ Candidate projects — the work I stand behind
@@ -253,12 +259,12 @@ Top 10 languages across all my GitHub repositories
 **Last successful refresh:** 12 Dec 2026, 23:43:01 UTC · 13 Dec 2026, 01:43:01 EET (Sofia)
 <!--END_SECTION:repo_langs-->
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Quote" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a4b8c&height=150&section=footer&text=thanks%20for%20visiting!&fontSize=36&fontColor=58a6ff&fontAlignY=65" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Quote" />
+</p>
 
