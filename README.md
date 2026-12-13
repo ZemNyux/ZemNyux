@@ -17,6 +17,10 @@
 
 **Backend / Full-Stack Developer**, student at **IT STEP Academy** (Sofia, Bulgaria).
 
+
+<img align="right" width="380" src="./assets/coder.svg" alt="Coding" />
+
+
 I build web applications end to end: REST APIs and business logic on **C# / ASP.NET Core** and **Python / Django**, data layers on **SQL Server / Entity Framework Core**, and SPA frontends on **React**.
 
 - 🔭 **Now working on:** full-stack apps on ASP.NET Core Web API + React, real-time services with SignalR
