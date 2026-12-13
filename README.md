@@ -15,6 +15,8 @@
 
 # Hi, I'm ZemNyux
 
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="320" alt="Developer illustration" />
+
 **Backend / Full-Stack Developer**, student at **IT STEP Academy** (Sofia, Bulgaria).
 
 I build web applications end to end: REST APIs and business logic on **C# / ASP.NET Core** and **Python / Django**, data layers on **SQL Server / Entity Framework Core**, and SPA frontends on **React**.
@@ -24,6 +26,9 @@ I build web applications end to end: REST APIs and business logic on **C# / ASP.
 - 💬 **Ask me about:** C#, ASP.NET Core, EF Core, SQL Server, Django, React, custom PC builds
 - 📫 **Reach me:** [Telegram — @ZemNyux](https://t.me/ZemNyux) · nikita.gaber2703@gmail.com
 
+<br clear="right" />
+
+---
 ---
 
 ## ⭐ Candidate projects — the work I stand behind
