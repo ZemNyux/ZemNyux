@@ -29,7 +29,6 @@ I build web applications end to end: REST APIs and business logic on **C# / ASP.
 <br clear="right" />
 
 ---
----
 
 ## ⭐ Candidate projects — the work I stand behind
 
