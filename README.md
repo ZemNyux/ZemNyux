@@ -1,16 +1,19 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a4b8c&height=200&section=header&text=ZemNyux&fontSize=70&fontColor=58a6ff&fontAlignY=38&desc=backend%20developer%20%7C%20software%20engineer&descSize=22&descAlignY=60" width="100%" alt="ZemNyux banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a4b8c&height=200&section=header&text=ZemNyux&fontSize=70&fontColor=58a6ff&fontAlignY=38&desc=backend%20developer%20%7C%20software%20engineer&descSize=22&descAlignY=60" width="100%" />
 </p>
 
 <div align="center">
+
   <img src="https://count.getloli.com/get/@:ZemNyux?theme=moebooru" alt="visitors" />
-  <br /><br />
+
+  <br/>
+  <br/>
+
   <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&size=20&pause=1200&color=1A8CFF&center=true&vCenter=true&width=620&height=34&lines=Backend+%2F+Full-Stack+Developer;C%23+%C2%B7+ASP.NET+Core+%C2%B7+Django+%C2%B7+React" alt="typing" />
+
 </div>
 
 # Hi, I'm ZemNyux
-
-<!-- TODO: DEVELOPER_ILLUSTRATION — сюда аккуратно встроим картинку/иллюстрацию разработчика -->
 
 **Backend / Full-Stack Developer**, student at **IT STEP Academy** (Sofia, Bulgaria).
 
@@ -102,7 +105,7 @@ Small, sharp projects that each isolate one production skill:
 
 ---
 
-## 🛠️ Tech stack
+## Tech stack
 
 **Backend:** C# · ASP.NET Core (MVC / Web API / SignalR / Razor Pages) · Entity Framework Core · SQL Server · Python · Django
 
@@ -119,35 +122,142 @@ Small, sharp projects that each isolate one production skill:
 ### Tools & Platforms
 [![Tools & Platforms](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,rider,webstorm,pycharm,clion,docker,mysql,postgres,sqlite,firebase,azure,vercel,netlify,vite,npm,linux,windows,arduino,blender&theme=dark&perline=12)](https://skillicons.dev)
 
+
+
 ---
 
-## 📊 Stats
+## Stats
 
-### 💻 Weekly Coding Activity
+## 💻 Weekly Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](https://img.shields.io/badge/Code%20Time-0%20secs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-0%20secs-blue?style=flat)
 
-![Profile Views](https://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.85%20million%20lines%20of%20code-blue?style=flat)
 
-**🐱 My GitHub Data**
+**🐱 My GitHub Data** 
 
-> 📦 344.2 kB Used in GitHub's Storage
->
+> 📦 344.2 kB Used in GitHub's Storage 
+ > 
 > 🏆 757 Contributions in the Year 2026
->
+ > 
 > 🚫 Not Opted to Hire
->
-> 📜 57 Public Repositories
->
-> 🔑 1 Private Repositories
-
-**I'm a Night 🦉**
+ > 
+> 📜 57 Public Repositories 
+ > 
+> 🔑 1 Private Repositories 
+ > 
+**I'm a Night 🦉** 
 
 ```text
-🌞 Morning                65 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 %
-🌆 Daytime                426 commits         ███████████░░░░░░░░░░░░░░   43.12 %
-🌃 Evening                364 commits         █████████░░░░░░░░░░░░░░░░   36.84 %
-🌙 Night                  133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.46 %
+🌞 Morning                65 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
+🌆 Daytime                426 commits         ███████████░░░░░░░░░░░░░░   43.12 % 
+🌃 Evening                364 commits         █████████░░░░░░░░░░░░░░░░   36.84 % 
+🌙 Night                  133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+```
+📅 **I'm Most Productive on Thursday** 
+
+```text
+Monday                   67 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
+Tuesday                  140 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
+Wednesday                189 commits         █████░░░░░░░░░░░░░░░░░░░░   19.13 % 
+Thursday                 297 commits         ████████░░░░░░░░░░░░░░░░░   30.06 % 
+Friday                   107 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
+Saturday                 122 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
+Sunday                   66 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+No Activity Tracked This Week
+
+🔥 Editors: 
+No Activity Tracked This Week
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
+**I Mostly Code in JavaScript** 
+
+```text
+JavaScript               16 repos            ████████░░░░░░░░░░░░░░░░░   31.37 % 
+C#                       15 repos            ███████░░░░░░░░░░░░░░░░░░   29.41 % 
+HTML                     8 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
+CSS                      5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
+Python                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+```
+
+
+
+ Last Updated on 12/12/2026 23:19:05 UTC
+<!--END_SECTION:waka-->
+
+<p>
+  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ZemNyux&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ZemNyux&show_icons=true&locale=en&theme=tokyonight" alt="github stats" />
+</p>
+
+<br clear="left" />
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZemNyux&theme=tokyonight" alt="streak" />
+</p>
+
+## 📈 Full Metrics
+<img src="https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/github-metrics.svg" width="100%" alt="Full Metrics" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/github-contribution-grid-snake.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ZemNyux/ZemNyux/output/pacman-contribution-graph.svg">
+</picture>
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&size=14&color=8A8580&center=true&vCenter=true&width=500&height=26&lines=C%D8%9EMORGUE+%C2%A9+ZEMNYUX" alt="footer" />
+</div>
+
+<!--START_SECTION:repo_langs-->
+## 🧬 Languages Across My GitHub Repositories
+
+Top 10 languages across all my GitHub repositories
+
+| # | Language | Share of code | Distribution | Repositories | Detected size |
+|---:|:---|---:|:---|---:|---:|
+| 1 | JavaScript | **32.51%** | `████████░░░░░░░░░░░░░░░░` | 37 | 2.30 MiB |
+| 2 | C# | **19.74%** | `█████░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
+| 3 | CSS | **17.53%** | `████░░░░░░░░░░░░░░░░░░░░` | 38 | 1.24 MiB |
+| 4 | Python | **9.80%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 3 | 709.32 KiB |
+| 5 | HTML | **8.67%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 38 | 627.31 KiB |
+| 6 | C++ | **8.34%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
+| 7 | TypeScript | **3.25%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 235.17 KiB |
+| 8 | Dockerfile | **0.06%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 4.43 KiB |
+| 9 | C | **0.05%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 3.76 KiB |
+| 10 | Sass | **0.03%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 2.44 KiB |
+
+**Languages/formats found:** 12 · **Repositories scanned:** 59 (53 with language data, 1 private, 1 forks) · **Detected code:** 7.07 MiB. **Other 2 languages:** 0.03% of detected code.
+
+**Last successful refresh:** 12 Dec 2026, 23:43:01 UTC · 13 Dec 2026, 01:43:01 EET (Sofia)
+<!--END_SECTION:repo_langs-->
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a4b8c&height=150&section=footer&text=thanks%20for%20visiting!&fontSize=36&fontColor=58a6ff&fontAlignY=65" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Quote" />
+</p>
