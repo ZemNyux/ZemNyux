@@ -24,12 +24,6 @@ I build web applications end to end: REST APIs and business logic on **C# / ASP.
 - 💬 **Ask me about:** C#, ASP.NET Core, EF Core, SQL Server, Django, React, custom PC builds
 - 📫 **Reach me:** [Telegram — @ZemNyux](https://t.me/ZemNyux) · nikita.gaber2703@gmail.com
 
-<p align="center">
-  <img src="./undraw_bookworm_pb4e.svg" width="180" alt="Illustration of a person reading a book" />
-  <img src="./undraw_confident-presenter_zya3.svg" width="220" alt="Illustration of a confident presenter" />
-  <img src="./undraw_web-infographic_fq8m.svg" width="220" alt="Illustration of a web infographic" />
-</p>
-
 ---
 
 ## ⭐ Candidate projects — the work I stand behind
