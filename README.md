@@ -244,20 +244,20 @@ Top 10 languages across all my GitHub repositories
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |---:|:---|---:|:---|---:|---:|
-| 1 | JavaScript | **32.51%** | `████████░░░░░░░░░░░░░░░░` | 37 | 2.30 MiB |
-| 2 | C# | **19.74%** | `█████░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
-| 3 | CSS | **17.53%** | `████░░░░░░░░░░░░░░░░░░░░` | 38 | 1.24 MiB |
-| 4 | Python | **9.80%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 3 | 709.32 KiB |
-| 5 | HTML | **8.67%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 38 | 627.31 KiB |
-| 6 | C++ | **8.34%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
-| 7 | TypeScript | **3.25%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 235.17 KiB |
-| 8 | Dockerfile | **0.06%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 4.43 KiB |
-| 9 | C | **0.05%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 3.76 KiB |
+| 1 | JavaScript | **32.47%** | `████████░░░░░░░░░░░░░░░░` | 37 | 2.30 MiB |
+| 2 | C# | **19.71%** | `█████░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
+| 3 | CSS | **17.51%** | `████░░░░░░░░░░░░░░░░░░░░` | 38 | 1.24 MiB |
+| 4 | Python | **9.79%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 3 | 709.32 KiB |
+| 5 | HTML | **8.66%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 38 | 627.31 KiB |
+| 6 | C++ | **8.33%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
+| 7 | TypeScript | **3.24%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 235.17 KiB |
+| 8 | C | **0.17%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 12.14 KiB |
+| 9 | Dockerfile | **0.06%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 4.43 KiB |
 | 10 | Sass | **0.03%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 2.44 KiB |
 
-**Languages/formats found:** 12 · **Repositories scanned:** 59 (53 with language data, 1 private, 1 forks) · **Detected code:** 7.07 MiB. **Other 2 languages:** 0.03% of detected code.
+**Languages/formats found:** 12 · **Repositories scanned:** 59 (53 with language data, 1 private, 1 forks) · **Detected code:** 7.08 MiB. **Other 2 languages:** 0.03% of detected code.
 
-**Last successful refresh:** 13 Dec 2026, 12:09:57 UTC · 13 Dec 2026, 14:09:57 EET (Sofia)
+**Last successful refresh:** 14 Dec 2026, 07:27:59 UTC · 14 Dec 2026, 09:27:59 EET (Sofia)
 <!--END_SECTION:repo_langs-->
 
 <p align="center">
