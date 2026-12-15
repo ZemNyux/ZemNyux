@@ -139,9 +139,9 @@ Small, sharp projects that each isolate one production skill:
 
 **🐱 My GitHub Data** 
 
-> 📦 382.0 kB Used in GitHub's Storage 
+> 📦 467.1 kB Used in GitHub's Storage 
  > 
-> 🏆 803 Contributions in the Year 2026
+> 🏆 880 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -152,21 +152,21 @@ Small, sharp projects that each isolate one production skill:
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                65 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
-🌆 Daytime                426 commits         ██████████░░░░░░░░░░░░░░░   41.20 % 
-🌃 Evening                368 commits         █████████░░░░░░░░░░░░░░░░   35.59 % 
-🌙 Night                  175 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
+🌞 Morning                65 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
+🌆 Daytime                433 commits         ██████████░░░░░░░░░░░░░░░   38.94 % 
+🌃 Evening                439 commits         ██████████░░░░░░░░░░░░░░░   39.48 % 
+🌙 Night                  175 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
-Tuesday                  140 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.54 % 
-Wednesday                189 commits         █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
-Thursday                 297 commits         ███████░░░░░░░░░░░░░░░░░░   28.72 % 
-Friday                   107 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.35 % 
-Saturday                 122 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
-Sunday                   106 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
+Monday                   106 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
+Tuesday                  185 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.64 % 
+Wednesday                189 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
+Thursday                 297 commits         ███████░░░░░░░░░░░░░░░░░░   26.71 % 
+Friday                   107 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
+Saturday                 122 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
+Sunday                   106 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
 ```
 
 
@@ -196,7 +196,14 @@ CSS                      5 repos             ██░░░░░░░░░�
 Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
 ```
 
- Last Updated on 14/12/2026 12:46:58 UTC
+
+
+**Timeline**
+
+![Lines of Code chart](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/assets/bar_graph.png)
+
+
+ Last Updated on 15/12/2026 18:37:53 UTC
 <!--END_SECTION:waka-->
 
 <p>
