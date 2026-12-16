@@ -36,7 +36,7 @@ I build web applications end to end: REST APIs and business logic on **C# / ASP.
   </a>
 </p>
 
-> **[Interactive-Solar-System-Demo](https://github.com/ZemNyux/Interactive-Solar-System-Demo)** — an interactive force-directed map of my whole GitHub: 57 real repositories hang on glowing language branches, every node is clickable with a smooth fly-to camera, info panels, live search and physics you can bend by dragging. Custom Canvas engine + React + TypeScript at 60 fps — no graph libraries.
+> **[Interactive-Solar-System-Demo](https://interactive-solar-system-demo.vercel.app/)** — an interactive force-directed map of my whole GitHub: 57 real repositories hang on glowing language branches, every node is clickable with a smooth fly-to camera, info panels, live search and physics you can bend by dragging. Custom Canvas engine + React + TypeScript at 60 fps — no graph libraries.
 
 ---
 
