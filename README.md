@@ -236,20 +236,20 @@ Top 10 languages across all my GitHub repositories
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |---:|:---|---:|:---|---:|---:|
-| 1 | JavaScript | **31.91%** | `████████░░░░░░░░░░░░░░░░` | 37 | 2.30 MiB |
-| 2 | C# | **19.39%** | `█████░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
-| 3 | CSS | **17.74%** | `████░░░░░░░░░░░░░░░░░░░░` | 38 | 1.28 MiB |
-| 4 | HTML | **9.68%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 38 | 713.64 KiB |
-| 5 | Python | **9.62%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 3 | 709.32 KiB |
-| 6 | C++ | **8.18%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
-| 7 | TypeScript | **3.19%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 235.17 KiB |
+| 1 | JavaScript | **31.65%** | `████████░░░░░░░░░░░░░░░░` | 38 | 2.30 MiB |
+| 2 | C# | **19.23%** | `█████░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
+| 3 | CSS | **17.89%** | `████░░░░░░░░░░░░░░░░░░░░` | 39 | 1.30 MiB |
+| 4 | HTML | **9.60%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 39 | 714.17 KiB |
+| 5 | Python | **9.54%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 3 | 709.32 KiB |
+| 6 | C++ | **8.11%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
+| 7 | TypeScript | **3.69%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 2 | 274.45 KiB |
 | 8 | C | **0.16%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 12.14 KiB |
 | 9 | Dockerfile | **0.06%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 4.43 KiB |
 | 10 | Sass | **0.03%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 2.44 KiB |
 
-**Languages/formats found:** 12 · **Repositories scanned:** 59 (53 with language data, 1 private, 1 forks) · **Detected code:** 7.20 MiB. **Other 2 languages:** 0.03% of detected code.
+**Languages/formats found:** 12 · **Repositories scanned:** 60 (54 with language data, 0 private, 1 forks) · **Detected code:** 7.26 MiB. **Other 2 languages:** 0.03% of detected code.
 
-**Last successful refresh:** 16 Dec 2026, 05:40:24 UTC · 16 Dec 2026, 07:40:24 EET (Sofia)
+**Last successful refresh:** 16 Dec 2026, 16:49:33 UTC · 16 Dec 2026, 18:49:33 EET (Sofia)
 <!--END_SECTION:repo_langs-->
 
  Last Updated on 16/12/2026 11:12:08 UTC
