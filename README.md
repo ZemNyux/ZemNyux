@@ -218,12 +218,6 @@ Python                   3 repos             █░░░░░░░░░░�
 ```
 
 
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/assets/bar_graph.png)
-
-
  Last Updated on 16/12/2026 11:12:08 UTC
 <!--END_SECTION:waka-->
 
