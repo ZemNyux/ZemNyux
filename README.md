@@ -242,20 +242,20 @@ Top 10 languages across all my GitHub repositories
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |---:|:---|---:|:---|---:|---:|
-| 1 | JavaScript | **32.47%** | `████████░░░░░░░░░░░░░░░░` | 37 | 2.30 MiB |
-| 2 | C# | **19.71%** | `█████░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
-| 3 | CSS | **17.51%** | `████░░░░░░░░░░░░░░░░░░░░` | 38 | 1.24 MiB |
-| 4 | Python | **9.79%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 3 | 709.32 KiB |
-| 5 | HTML | **8.66%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 38 | 627.31 KiB |
-| 6 | C++ | **8.33%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
-| 7 | TypeScript | **3.24%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 235.17 KiB |
-| 8 | C | **0.17%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 12.14 KiB |
+| 1 | JavaScript | **31.91%** | `████████░░░░░░░░░░░░░░░░` | 37 | 2.30 MiB |
+| 2 | C# | **19.39%** | `█████░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
+| 3 | CSS | **17.74%** | `████░░░░░░░░░░░░░░░░░░░░` | 38 | 1.28 MiB |
+| 4 | HTML | **9.68%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 38 | 713.64 KiB |
+| 5 | Python | **9.62%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 3 | 709.32 KiB |
+| 6 | C++ | **8.18%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
+| 7 | TypeScript | **3.19%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 235.17 KiB |
+| 8 | C | **0.16%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 12.14 KiB |
 | 9 | Dockerfile | **0.06%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 4.43 KiB |
 | 10 | Sass | **0.03%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 2.44 KiB |
 
-**Languages/formats found:** 12 · **Repositories scanned:** 59 (53 with language data, 1 private, 1 forks) · **Detected code:** 7.08 MiB. **Other 2 languages:** 0.03% of detected code.
+**Languages/formats found:** 12 · **Repositories scanned:** 59 (53 with language data, 1 private, 1 forks) · **Detected code:** 7.20 MiB. **Other 2 languages:** 0.03% of detected code.
 
-**Last successful refresh:** 15 Dec 2026, 09:41:30 UTC · 15 Dec 2026, 11:41:30 EET (Sofia)
+**Last successful refresh:** 16 Dec 2026, 05:40:24 UTC · 16 Dec 2026, 07:40:24 EET (Sofia)
 <!--END_SECTION:repo_langs-->
 
 <p align="center">
