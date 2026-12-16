@@ -28,6 +28,18 @@ I build web applications end to end: REST APIs and business logic on **C# / ASP.
 
 ---
 
+## 🕸️ My GitHub as a Spider Web
+
+<p align="center">
+  <a href="https://github.com/ZemNyux/Interactive-Solar-System-Demo">
+    <img src="https://raw.githubusercontent.com/ZemNyux/Interactive-Solar-System-Demo/interactive-solar-system-demo-80ff7/docs/preview.svg" width="100%" alt="Interactive spider web of my GitHub repositories" />
+  </a>
+</p>
+
+> **[Interactive-Solar-System-Demo](https://github.com/ZemNyux/Interactive-Solar-System-Demo)** — an interactive force-directed map of my whole GitHub: 57 real repositories hang on glowing language branches, every node is clickable with a smooth fly-to camera, info panels, live search and physics you can bend by dragging. Custom Canvas engine + React + TypeScript at 60 fps — no graph libraries.
+
+---
+
 ## ⭐ Candidate projects — the work I stand behind
 
 > Every project below is a complete, documented piece of work: each repository has a README with the architecture, the engineering decisions and the real problems hit along the way. Click any name to jump in.
@@ -281,5 +293,4 @@ Top 10 languages across all my GitHub repositories
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a4b8c&height=150&section=footer&text=thanks%20for%20visiting!&fontSize=36&fontColor=58a6ff&fontAlignY=65" width="100%" />
 </p>
-
 
