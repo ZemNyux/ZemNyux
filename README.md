@@ -31,12 +31,12 @@ I build web applications end to end: REST APIs and business logic on **C# / ASP.
 ## 🕸️ My GitHub as a Spider Web
 
 <p align="center">
-  <a href="https://github.com/ZemNyux/Interactive-Solar-System-Demo">
-    <img src="https://raw.githubusercontent.com/ZemNyux/Interactive-Solar-System-Demo/interactive-solar-system-demo-80ff7/docs/preview.svg" width="100%" alt="Interactive spider web of my GitHub repositories" />
+  <a href="https://github.com/ZemNyux/Interactive-Solar-System">
+    <img src="https://raw.githubusercontent.com/ZemNyux/Interactive-Solar-System/main/docs/preview.svg" width="100%" alt="Interactive spider web of my GitHub repositories" />
   </a>
 </p>
 
-> **[Interactive-Solar-System-Demo](https://interactive-solar-system-demo.vercel.app/)** — an interactive force-directed map of my whole GitHub: 57 real repositories hang on glowing language branches, every node is clickable with a smooth fly-to camera, info panels, live search and physics you can bend by dragging. Custom Canvas engine + React + TypeScript at 60 fps — no graph libraries.
+> **[Interactive-Solar-System](https://interactive-solar-system-demo.vercel.app/)** — an interactive force-directed map of my whole GitHub: 57 real repositories hang on glowing language branches, every node is clickable with a smooth fly-to camera, info panels, live search and physics you can bend by dragging. **v2:** the map auto-syncs with the GitHub API on every load, plus a particle system, energy flows traveling along the links, orbital rings and realistic sphere shading. Custom Canvas engine + React + TypeScript at 60 fps — no graph libraries.
 
 ---
 
