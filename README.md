@@ -303,5 +303,5 @@ Top 10 languages across all my GitHub repositories
 
 **Languages/formats found:** 12 · **Repositories scanned:** 61 (55 with language data, 0 private, 1 forks) · **Detected code:** 7.44 MiB. **Other 2 languages:** 0.03% of detected code.
 
-**Last successful refresh:** 18 Dec 2026, 04:25:25 UTC · 18 Dec 2026, 06:25:25 EET (Sofia)
+**Last successful refresh:** 18 Dec 2026, 12:10:16 UTC · 18 Dec 2026, 14:10:16 EET (Sofia)
 <!--END_SECTION:repo_langs-->
