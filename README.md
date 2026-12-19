@@ -290,18 +290,18 @@ Top 10 languages across all my GitHub repositories
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |---:|:---|---:|:---|---:|---:|
-| 1 | JavaScript | **30.90%** | `███████░░░░░░░░░░░░░░░░░` | 38 | 2.30 MiB |
-| 2 | C# | **18.77%** | `█████░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
-| 3 | CSS | **17.50%** | `████░░░░░░░░░░░░░░░░░░░░` | 40 | 1.30 MiB |
-| 4 | HTML | **9.38%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 40 | 714.69 KiB |
-| 5 | Python | **9.31%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 3 | 709.32 KiB |
-| 6 | C++ | **7.92%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
-| 7 | TypeScript | **5.94%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 3 | 452.74 KiB |
+| 1 | JavaScript | **30.94%** | `███████░░░░░░░░░░░░░░░░░` | 39 | 2.31 MiB |
+| 2 | C# | **18.70%** | `████░░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
+| 3 | CSS | **17.51%** | `████░░░░░░░░░░░░░░░░░░░░` | 41 | 1.31 MiB |
+| 4 | Python | **9.40%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 4 | 719.41 KiB |
+| 5 | HTML | **9.35%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 41 | 714.98 KiB |
+| 6 | C++ | **7.89%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
+| 7 | TypeScript | **5.92%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 3 | 452.74 KiB |
 | 8 | C | **0.16%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 12.14 KiB |
-| 9 | Dockerfile | **0.06%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 4.43 KiB |
+| 9 | Dockerfile | **0.07%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 5 | 5.19 KiB |
 | 10 | Sass | **0.03%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 2.44 KiB |
 
-**Languages/formats found:** 12 · **Repositories scanned:** 61 (55 with language data, 0 private, 1 forks) · **Detected code:** 7.44 MiB. **Other 2 languages:** 0.03% of detected code.
+**Languages/formats found:** 12 · **Repositories scanned:** 62 (56 with language data, 0 private, 1 forks) · **Detected code:** 7.47 MiB. **Other 2 languages:** 0.04% of detected code.
 
-**Last successful refresh:** 19 Dec 2026, 11:37:56 UTC · 19 Dec 2026, 13:37:56 EET (Sofia)
+**Last successful refresh:** 19 Dec 2026, 16:39:44 UTC · 19 Dec 2026, 18:39:44 EET (Sofia)
 <!--END_SECTION:repo_langs-->
