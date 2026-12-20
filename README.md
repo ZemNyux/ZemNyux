@@ -145,7 +145,7 @@ Small, sharp projects that each isolate one production skill:
 ### 💻 Weekly Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%20hrs%2030%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-5%20hrs%2025%20mins-blue?style=flat)
 
@@ -157,7 +157,7 @@ Small, sharp projects that each isolate one production skill:
 
 > 📦 468.0 kB Used in GitHub's Storage 
  > 
-> 🏆 977 Contributions in the Year 2026
+> 🏆 981 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -168,21 +168,21 @@ Small, sharp projects that each isolate one production skill:
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                65 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
-🌆 Daytime                480 commits         ██████████░░░░░░░░░░░░░░░   40.10 % 
-🌃 Evening                464 commits         ██████████░░░░░░░░░░░░░░░   38.76 % 
-🌙 Night                  188 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
+🌞 Morning                65 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
+🌆 Daytime                483 commits         ██████████░░░░░░░░░░░░░░░   40.22 % 
+🌃 Evening                465 commits         ██████████░░░░░░░░░░░░░░░   38.72 % 
+🌙 Night                  188 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   106 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.86 % 
-Tuesday                  198 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
-Wednesday                226 commits         █████░░░░░░░░░░░░░░░░░░░░   18.88 % 
-Thursday                 319 commits         ███████░░░░░░░░░░░░░░░░░░   26.65 % 
-Friday                   120 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.03 % 
-Saturday                 122 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
-Sunday                   106 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.86 % 
+Monday                   106 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
+Tuesday                  198 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
+Wednesday                226 commits         █████░░░░░░░░░░░░░░░░░░░░   18.82 % 
+Thursday                 319 commits         ███████░░░░░░░░░░░░░░░░░░   26.56 % 
+Friday                   120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.99 % 
+Saturday                 126 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
+Sunday                   106 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
 ```
 
 
@@ -190,47 +190,48 @@ Sunday                   106 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 16 mins        ████████░░░░░░░░░░░░░░░░░   33.55 % 
-TypeScript               50 mins             █████░░░░░░░░░░░░░░░░░░░░   21.98 % 
-CSHTML                   20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
-JSON                     19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
-Markdown                 16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.23 % 
+Other                    1 hr 16 mins        ███████░░░░░░░░░░░░░░░░░░   29.59 % 
+TypeScript               50 mins             █████░░░░░░░░░░░░░░░░░░░░   19.39 % 
+Markdown                 30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+CSHTML                   20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
+JSON                     19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
 
 🔥 Editors: 
-WebStorm                 3 hrs 13 mins       █████████████████████░░░░   84.50 % 
-Rider                    35 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
+WebStorm                 3 hrs 27 mins       ████████████████████░░░░░   79.77 % 
+Rider                    35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
+PyCharm                  17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 36 mins (68.18%)
+⏱ AI Coding Time: 2 hrs 47 mins (64.44%)
 
-✍️ 870 lines written by AI, 11,698 lines written by hand (6.92% AI-written)
+✍️ 1,337 lines written by AI, 11,698 lines written by hand (10.26% AI-written)
 
-🔤 1,259,958 Input Tokens, 267,449 Output Tokens
+🔤 1,397,667 Input Tokens, 296,386 Output Tokens
 
-💵 $0.63 Estimated AI Cost This Week
+💵 $0.67 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 14 AI Prompts
+🧠 9 AI Sessions, 17 AI Prompts
 
-GPT                      899 lines           █████████████████████████   100.00 % 
+GPT                      1,368 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 6.92% of written lines came from AI
-📝 Concise Prompter — average 278 characters per prompt
+🧑‍💻 Mostly Hands-On — 10.26% of written lines came from AI
+📝 Concise Prompter — average 355 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 92.87% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 89.54% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-C#                       15 repos            ███████░░░░░░░░░░░░░░░░░░   27.78 % 
-HTML                     8 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
-CSS                      5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
-TypeScript               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
-Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
+JavaScript               17 repos            ████████░░░░░░░░░░░░░░░░░   30.91 % 
+C#                       15 repos            ███████░░░░░░░░░░░░░░░░░░   27.27 % 
+HTML                     8 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.55 % 
+TypeScript               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
 ```
 
 
@@ -240,7 +241,7 @@ Python                   3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 04:07:07 UTC
+ Last Updated on 20/12/2026 03:53:42 UTC
 <!--END_SECTION:waka-->
 
 <p>
