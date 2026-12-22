@@ -202,28 +202,6 @@ Rider                    35 mins             ████░░░░░░░�
 PyCharm                  17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
 ```
 
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 1 hr 45 mins (53.3%)
-
-✍️ 1,337 lines written by AI, 11,698 lines written by hand (10.26% AI-written)
-
-🔤 562,687 Input Tokens, 205,972 Output Tokens
-
-💵 $0.59 Estimated AI Cost This Week
-
-🧠 6 AI Sessions, 9 AI Prompts
-
-GPT                      1,368 lines         █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 10.26% of written lines came from AI
-📝 Concise Prompter — average 436 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 89.54% of changed lines were hand-edited
-```
-
 **I Mostly Code in JavaScript** 
 
 ```text
@@ -233,13 +211,6 @@ HTML                     8 repos             ████░░░░░░░�
 TypeScript               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
 Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
 ```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/assets/bar_graph.png)
-
 
  Last Updated on 22/12/2026 05:46:45 UTC
 <!--END_SECTION:waka-->
