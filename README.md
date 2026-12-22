@@ -219,20 +219,20 @@ Top 10 languages across all my GitHub repositories
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |---:|:---|---:|:---|---:|---:|
-| 1 | JavaScript | **30.94%** | `███████░░░░░░░░░░░░░░░░░` | 39 | 2.31 MiB |
-| 2 | C# | **18.70%** | `████░░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
-| 3 | CSS | **17.51%** | `████░░░░░░░░░░░░░░░░░░░░` | 41 | 1.31 MiB |
-| 4 | Python | **9.40%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 4 | 719.41 KiB |
-| 5 | HTML | **9.35%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 41 | 714.98 KiB |
-| 6 | C++ | **7.89%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
-| 7 | TypeScript | **5.92%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 3 | 452.74 KiB |
+| 1 | JavaScript | **30.93%** | `███████░░░░░░░░░░░░░░░░░` | 39 | 2.31 MiB |
+| 2 | C# | **18.68%** | `████░░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
+| 3 | CSS | **17.54%** | `████░░░░░░░░░░░░░░░░░░░░` | 41 | 1.31 MiB |
+| 4 | Python | **9.41%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 4 | 720.56 KiB |
+| 5 | HTML | **9.34%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 41 | 714.98 KiB |
+| 6 | C++ | **7.88%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
+| 7 | TypeScript | **5.91%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 3 | 452.74 KiB |
 | 8 | C | **0.16%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 12.14 KiB |
 | 9 | Dockerfile | **0.07%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 5 | 5.19 KiB |
 | 10 | Sass | **0.03%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 2.44 KiB |
 
-**Languages/formats found:** 12 · **Repositories scanned:** 62 (56 with language data, 0 private, 1 forks) · **Detected code:** 7.47 MiB. **Other 2 languages:** 0.04% of detected code.
+**Languages/formats found:** 12 · **Repositories scanned:** 62 (56 with language data, 0 private, 1 forks) · **Detected code:** 7.48 MiB. **Other 2 languages:** 0.04% of detected code.
 
-**Last successful refresh:** 22 Dec 2026, 13:39:25 UTC · 22 Dec 2026, 15:39:25 EET (Sofia)
+**Last successful refresh:** 22 Dec 2026, 22:49:29 UTC · 23 Dec 2026, 00:49:29 EET (Sofia)
 <!--END_SECTION:repo_langs-->
 
 
