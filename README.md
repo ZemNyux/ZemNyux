@@ -283,3 +283,25 @@ Python                   3 repos             █░░░░░░░░░░�
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a4b8c&height=150&section=footer&text=thanks%20for%20visiting!&fontSize=36&fontColor=58a6ff&fontAlignY=65" width="100%" />
 </p>
 
+<!--START_SECTION:repo_langs-->
+## 🧬 Languages Across My GitHub Repositories
+
+Top 10 languages across all my GitHub repositories
+
+| # | Language | Share of code | Distribution | Repositories | Detected size |
+|---:|:---|---:|:---|---:|---:|
+| 1 | JavaScript | **30.93%** | `███████░░░░░░░░░░░░░░░░░` | 39 | 2.31 MiB |
+| 2 | C# | **18.68%** | `████░░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
+| 3 | CSS | **17.54%** | `████░░░░░░░░░░░░░░░░░░░░` | 41 | 1.31 MiB |
+| 4 | Python | **9.41%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 4 | 720.56 KiB |
+| 5 | HTML | **9.34%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 41 | 714.98 KiB |
+| 6 | C++ | **7.88%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
+| 7 | TypeScript | **5.91%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 3 | 452.74 KiB |
+| 8 | C | **0.16%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 12.14 KiB |
+| 9 | Dockerfile | **0.07%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 5 | 5.19 KiB |
+| 10 | Sass | **0.03%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 2.44 KiB |
+
+**Languages/formats found:** 12 · **Repositories scanned:** 62 (56 with language data, 0 private, 1 forks) · **Detected code:** 7.48 MiB. **Other 2 languages:** 0.04% of detected code.
+
+**Last successful refresh:** 23 Dec 2026, 05:11:05 UTC · 23 Dec 2026, 07:11:05 EET (Sofia)
+<!--END_SECTION:repo_langs-->
