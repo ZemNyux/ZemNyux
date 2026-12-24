@@ -293,7 +293,7 @@ Top 10 languages across all my GitHub repositories
 | 1 | JavaScript | **30.93%** | `███████░░░░░░░░░░░░░░░░░` | 39 | 2.31 MiB |
 | 2 | C# | **18.68%** | `████░░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
 | 3 | CSS | **17.54%** | `████░░░░░░░░░░░░░░░░░░░░` | 41 | 1.31 MiB |
-| 4 | Python | **9.41%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 4 | 720.56 KiB |
+| 4 | Python | **9.41%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 4 | 720.75 KiB |
 | 5 | HTML | **9.34%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 41 | 714.98 KiB |
 | 6 | C++ | **7.88%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
 | 7 | TypeScript | **5.91%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 3 | 452.74 KiB |
@@ -303,5 +303,5 @@ Top 10 languages across all my GitHub repositories
 
 **Languages/formats found:** 12 · **Repositories scanned:** 62 (56 with language data, 0 private, 1 forks) · **Detected code:** 7.48 MiB. **Other 2 languages:** 0.04% of detected code.
 
-**Last successful refresh:** 23 Dec 2026, 22:39:49 UTC · 24 Dec 2026, 00:39:49 EET (Sofia)
+**Last successful refresh:** 24 Dec 2026, 05:16:56 UTC · 24 Dec 2026, 07:16:56 EET (Sofia)
 <!--END_SECTION:repo_langs-->
