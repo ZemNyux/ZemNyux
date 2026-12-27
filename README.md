@@ -289,18 +289,18 @@ Top 10 languages across all my GitHub repositories
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |---:|:---|---:|:---|---:|---:|
-| 1 | JavaScript | **30.93%** | `███████░░░░░░░░░░░░░░░░░` | 39 | 2.31 MiB |
-| 2 | C# | **18.68%** | `████░░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
-| 3 | CSS | **17.54%** | `████░░░░░░░░░░░░░░░░░░░░` | 41 | 1.31 MiB |
-| 4 | Python | **9.41%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 4 | 720.75 KiB |
-| 5 | HTML | **9.34%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 41 | 714.98 KiB |
-| 6 | C++ | **7.88%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
-| 7 | TypeScript | **5.91%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 3 | 452.74 KiB |
-| 8 | C | **0.16%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 12.14 KiB |
-| 9 | Dockerfile | **0.07%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 5 | 5.19 KiB |
-| 10 | Sass | **0.03%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 2.44 KiB |
+| 1 | JavaScript | **30.80%** | `███████░░░░░░░░░░░░░░░░░` | 39 | 2.31 MiB |
+| 2 | C# | **18.60%** | `████░░░░░░░░░░░░░░░░░░░░` | 24 | 1.40 MiB |
+| 3 | CSS | **17.46%** | `████░░░░░░░░░░░░░░░░░░░░` | 41 | 1.31 MiB |
+| 4 | Python | **9.37%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 4 | 720.75 KiB |
+| 5 | HTML | **9.30%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 41 | 714.98 KiB |
+| 6 | C++ | **7.85%** | `██░░░░░░░░░░░░░░░░░░░░░░` | 6 | 603.44 KiB |
+| 7 | TypeScript | **5.89%** | `█░░░░░░░░░░░░░░░░░░░░░░░` | 3 | 452.74 KiB |
+| 8 | Luau | **0.42%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 1 | 32.04 KiB |
+| 9 | C | **0.16%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 12.14 KiB |
+| 10 | Dockerfile | **0.07%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 5 | 5.19 KiB |
 
-**Languages/formats found:** 12 · **Repositories scanned:** 62 (56 with language data, 0 private, 1 forks) · **Detected code:** 7.48 MiB. **Other 2 languages:** 0.04% of detected code.
+**Languages/formats found:** 13 · **Repositories scanned:** 63 (57 with language data, 0 private, 1 forks) · **Detected code:** 7.51 MiB. **Other 3 languages:** 0.08% of detected code.
 
-**Last successful refresh:** 26 Dec 2026, 21:30:03 UTC · 26 Dec 2026, 23:30:03 EET (Sofia)
+**Last successful refresh:** 27 Dec 2026, 04:47:25 UTC · 27 Dec 2026, 06:47:25 EET (Sofia)
 <!--END_SECTION:repo_langs-->
