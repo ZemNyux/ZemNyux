@@ -155,34 +155,34 @@ Small, sharp projects that each isolate one production skill:
 
 **🐱 My GitHub Data** 
 
-> 📦 467.9 kB Used in GitHub's Storage 
+> 📦 468.0 kB Used in GitHub's Storage 
  > 
-> 🏆 1,026 Contributions in the Year 2026
+> 🏆 1,030 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 60 Public Repositories 
+> 📜 61 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                65 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
-🌆 Daytime                497 commits         ██████████░░░░░░░░░░░░░░░   39.86 % 
-🌃 Evening                481 commits         ██████████░░░░░░░░░░░░░░░   38.57 % 
-🌙 Night                  204 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
+🌞 Morning                65 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
+🌆 Daytime                497 commits         ██████████░░░░░░░░░░░░░░░   39.76 % 
+🌃 Evening                483 commits         ██████████░░░░░░░░░░░░░░░   38.64 % 
+🌙 Night                  205 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.40 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   107 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
-Tuesday                  215 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
-Wednesday                228 commits         █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
-Thursday                 331 commits         ███████░░░░░░░░░░░░░░░░░░   26.54 % 
-Friday                   129 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
-Saturday                 126 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.10 % 
-Sunday                   111 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
+Monday                   107 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 % 
+Tuesday                  215 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.20 % 
+Wednesday                228 commits         █████░░░░░░░░░░░░░░░░░░░░   18.24 % 
+Thursday                 331 commits         ███████░░░░░░░░░░░░░░░░░░   26.48 % 
+Friday                   129 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
+Saturday                 128 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.24 % 
+Sunday                   112 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
 ```
 
 
@@ -190,46 +190,46 @@ Sunday                   111 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-YAML                     20 mins             ██████████░░░░░░░░░░░░░░░   39.42 % 
-Python                   11 mins             █████░░░░░░░░░░░░░░░░░░░░   21.99 % 
-JavaScript               6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
-Bash                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
-CSS                      3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+YAML                     19 mins             ██████████████░░░░░░░░░░░   56.54 % 
+Python                   3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+Bash                     3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+CSS                      2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
+JavaScript               1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
 
 🔥 Editors: 
-PyCharm                  50 mins             █████████████████████████   100.00 % 
+PyCharm                  33 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 mins (43.97%)
+⏱ AI Coding Time: 11 mins (32.96%)
 
-✍️ 653 lines written by AI, 74 lines written by hand (89.82% AI-written)
+✍️ 186 lines written by AI, 74 lines written by hand (71.54% AI-written)
 
-🔤 176,110 Input Tokens, 33,556 Output Tokens
+🔤 38,401 Input Tokens, 4,619 Output Tokens
 
-💵 $0.05 Estimated AI Cost This Week
+💵 $0.01 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 5 AI Prompts
+🧠 1 AI Sessions, 2 AI Prompts
 
-GPT                      655 lines           █████████████████████████   100.00 % 
+GPT                      186 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 89.82% of written lines came from AI
-📝 Concise Prompter — average 454 characters per prompt
+🤖 AI-Driven — 71.54% of written lines came from AI
+📝 Concise Prompter — average 67 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 11.96% of changed lines were hand-edited
+🚀 High AI Trust — 31.87% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               17 repos            ████████░░░░░░░░░░░░░░░░░   30.91 % 
-C#                       15 repos            ███████░░░░░░░░░░░░░░░░░░   27.27 % 
-HTML                     8 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.55 % 
-TypeScript               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
-Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+JavaScript               17 repos            ████████░░░░░░░░░░░░░░░░░   30.36 % 
+C#                       15 repos            ███████░░░░░░░░░░░░░░░░░░   26.79 % 
+TypeScript               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
+Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
+Luau                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
 ```
 
 
@@ -239,7 +239,7 @@ Python                   3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 04:51:13 UTC
+ Last Updated on 27/12/2026 04:39:05 UTC
 <!--END_SECTION:waka-->
 
 <p>
