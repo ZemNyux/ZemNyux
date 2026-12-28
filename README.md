@@ -151,38 +151,38 @@ Small, sharp projects that each isolate one production skill:
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.89%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.90%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 468.0 kB Used in GitHub's Storage 
+> 📦 475.2 kB Used in GitHub's Storage 
  > 
-> 🏆 1,030 Contributions in the Year 2026
+> 🏆 1,028 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 61 Public Repositories 
+> 📜 60 Public Repositories 
  > 
-> 🔑 0 Private Repositories 
+> 🔑 2 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                65 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
-🌆 Daytime                497 commits         ██████████░░░░░░░░░░░░░░░   39.76 % 
-🌃 Evening                483 commits         ██████████░░░░░░░░░░░░░░░   38.64 % 
-🌙 Night                  205 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.40 % 
+🌞 Morning                65 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
+🌆 Daytime                502 commits         ██████████░░░░░░░░░░░░░░░   39.65 % 
+🌃 Evening                492 commits         ██████████░░░░░░░░░░░░░░░   38.86 % 
+🌙 Night                  207 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   107 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 % 
-Tuesday                  215 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.20 % 
-Wednesday                228 commits         █████░░░░░░░░░░░░░░░░░░░░   18.24 % 
-Thursday                 331 commits         ███████░░░░░░░░░░░░░░░░░░   26.48 % 
-Friday                   129 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
-Saturday                 128 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.24 % 
-Sunday                   112 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
+Monday                   107 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
+Tuesday                  215 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
+Wednesday                228 commits         █████░░░░░░░░░░░░░░░░░░░░   18.01 % 
+Thursday                 331 commits         ███████░░░░░░░░░░░░░░░░░░   26.15 % 
+Friday                   129 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
+Saturday                 128 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.11 % 
+Sunday                   128 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.11 % 
 ```
 
 
@@ -225,11 +225,11 @@ GPT                      186 lines           ███████████�
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               17 repos            ████████░░░░░░░░░░░░░░░░░   30.36 % 
-C#                       15 repos            ███████░░░░░░░░░░░░░░░░░░   26.79 % 
-TypeScript               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
-Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
-Luau                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+JavaScript               17 repos            ███████░░░░░░░░░░░░░░░░░░   29.82 % 
+CSS                      6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+TypeScript               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+Luau                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
 ```
 
 
@@ -239,7 +239,7 @@ Luau                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 04:39:05 UTC
+ Last Updated on 28/12/2026 05:01:48 UTC
 <!--END_SECTION:waka-->
 
 <p>
