@@ -243,11 +243,18 @@ Luau                     1 repo              ░░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 <p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ZemNyux&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ZemNyux&show_icons=true&locale=en&theme=tokyonight" alt="github stats" />
+  <img align="left" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ZemNyux&theme=tokyonight" alt="top languages" />
+  <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZemNyux&theme=tokyonight" alt="github stats" />
 </p>
 
 <br clear="left" />
+
+<!-- The shared github-readme-stats demo (github-readme-stats.vercel.app) is paused: 503 DEPLOYMENT_PAUSED since 28 Dec 2026.
+     To restore the original cards, deploy your own instance: https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own
+     then swap these back in:
+<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ZemNyux&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
+<img align="center" src="https://github-readme-stats.vercel.app/api?username=ZemNyux&show_icons=true&locale=en&theme=tokyonight" alt="github stats" />
+-->
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZemNyux&theme=tokyonight" alt="streak" />
