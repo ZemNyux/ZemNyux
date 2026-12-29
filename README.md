@@ -307,7 +307,7 @@ Top 10 languages across all my GitHub repositories
 | 9 | C | **0.16%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 4 | 12.14 KiB |
 | 10 | Dockerfile | **0.07%** | `░░░░░░░░░░░░░░░░░░░░░░░░` | 5 | 5.19 KiB |
 
-**Languages/formats found:** 13 · **Repositories scanned:** 64 (58 with language data, 2 private, 1 forks) · **Detected code:** 7.59 MiB. **Other 3 languages:** 0.07% of detected code.
+**Languages/formats found:** 13 · **Repositories scanned:** 64 (58 with language data, 0 private, 1 forks) · **Detected code:** 7.59 MiB. **Other 3 languages:** 0.07% of detected code.
 
-**Last successful refresh:** 28 Dec 2026, 15:49:18 UTC · 28 Dec 2026, 17:49:18 EET (Sofia)
+**Last successful refresh:** 29 Dec 2026, 01:33:48 UTC · 29 Dec 2026, 03:33:48 EET (Sofia)
 <!--END_SECTION:repo_langs-->
