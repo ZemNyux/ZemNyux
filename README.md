@@ -155,9 +155,9 @@ Small, sharp projects that each isolate one production skill:
 
 **🐱 My GitHub Data** 
 
-> 📦 475.4 kB Used in GitHub's Storage 
+> 📦 475.5 kB Used in GitHub's Storage 
  > 
-> 🏆 1,048 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -168,18 +168,18 @@ Small, sharp projects that each isolate one production skill:
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                65 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.11 % 
-🌆 Daytime                504 commits         ██████████░░░░░░░░░░░░░░░   39.59 % 
-🌃 Evening                497 commits         ██████████░░░░░░░░░░░░░░░   39.04 % 
-🌙 Night                  207 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
+🌞 Morning                65 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.10 % 
+🌆 Daytime                505 commits         ██████████░░░░░░░░░░░░░░░   39.64 % 
+🌃 Evening                497 commits         ██████████░░░░░░░░░░░░░░░   39.01 % 
+🌙 Night                  207 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.25 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   110 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
-Tuesday                  217 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.05 % 
-Wednesday                230 commits         █████░░░░░░░░░░░░░░░░░░░░   18.07 % 
-Thursday                 331 commits         ██████░░░░░░░░░░░░░░░░░░░   26.00 % 
+Monday                   110 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+Tuesday                  217 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
+Wednesday                230 commits         █████░░░░░░░░░░░░░░░░░░░░   18.05 % 
+Thursday                 332 commits         ███████░░░░░░░░░░░░░░░░░░   26.06 % 
 Friday                   129 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.13 % 
 Saturday                 128 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
 Sunday                   128 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
@@ -190,19 +190,40 @@ Sunday                   128 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-GitIgnore file           3 mins              ██████████████████████░░░   88.43 % 
-Markdown                 0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
-YAML                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
-Luau                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
+Markdown                 40 mins             ███████████████░░░░░░░░░░   61.82 % 
+Other                    17 mins             ███████░░░░░░░░░░░░░░░░░░   27.26 % 
+GitIgnore file           3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+JavaScript               2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
+HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
 
 🔥 Editors: 
-PyCharm                  4 mins              █████████████████████████   100.00 % 
+PyCharm                  1 hr 4 mins         █████████████████████████   98.62 % 
+Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
+Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 58 mins (89.89%)
+
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+
+🔤 371,393 Input Tokens, 91,610 Output Tokens
+
+💵 $16.09 Estimated AI Cost This Week
+
+🧠 7 AI Sessions, 4 AI Prompts
+
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📄 Detailed Prompter — average 936 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -222,7 +243,7 @@ Luau                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ZemNyux/ZemNyux/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 05:17:06 UTC
+ Last Updated on 01/01/2027 05:40:57 UTC
 <!--END_SECTION:waka-->
 
 <p>
