@@ -21,8 +21,8 @@
 
 I build web applications end to end: REST APIs and business logic on **C# / ASP.NET Core** and **Python / Django**, data layers on **SQL Server / Entity Framework Core**, and SPA frontends on **React**.
 
-- 🔭 **Now working on:** full-stack apps on ASP.NET Core Web API + React, real-time services with SignalR
-- 🌱 **Learning:** Docker & Kubernetes, clean backend architecture, database optimization
+- 🔭 **Now working on:** full-stack apps on ASP.NET Core Web API + React
+- 🌱 **Learning:** Docker, clean backend architecture, database optimization
 - 💬 **Ask me about:** C#, ASP.NET Core, EF Core, SQL Server, Django, React, custom PC builds
 - 📫 **Reach me:** [Telegram — @ZemNyux](https://t.me/ZemNyux) · nikita.gaber2703@gmail.com
 
